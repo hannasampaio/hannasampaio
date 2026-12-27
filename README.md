@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:hannasampaio.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-C9A227?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar email"/>
+    <img src="https://img.shields.io/badge/Email-E0A030?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar email"/>
   </a>
 </p>
 
